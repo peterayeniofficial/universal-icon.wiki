@@ -2,6 +2,7 @@ Icon categories can vary depending on the context, but generally, they can be or
 
 1. **User Interface (UI) Icons:**
    - These icons are used within software or website interfaces to guide user interactions. Examples include a trash can for delete, a pencil for edit, or a magnifying glass for search.
+
    
 2. **Social Media Icons:**
    - These icons represent different social media platforms, such as Facebook, Twitter, Instagram, and LinkedIn. They are often used to link to social media profiles.
