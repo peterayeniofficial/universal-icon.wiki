@@ -1,6 +1,6 @@
 Icon categories can vary depending on the context, but generally, they can be organized based on their use case, style, or visual theme. Below are some common categories of icons, with a brief description for each:
 
-1. **User Interface (UI) Icons:**
+1. **Interface Icons:**
    - These icons are used within software or website interfaces to guide user interactions. Examples include a trash can for delete, a pencil for edit, or a magnifying glass for search.
 
    
@@ -60,5 +60,8 @@ Icon categories can vary depending on the context, but generally, they can be or
    
 20. **Branding Icons:**
    - These icons are specific to a brand or company, like a logo.
+
+20. **People Icons:**
+   - These icons are specific to different sets of users, like a person.
 
 This is not an exhaustive list, but these categories should give you a general sense of how icons can be organized based on their use or design. Different designers or companies might categorize their icons differently, and there are many more specialized categories that could be created based on the needs of a specific project or industry.
